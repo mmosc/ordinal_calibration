@@ -1,0 +1,34 @@
+{
+  "ItemKNN": {
+    "params": { "k": 350, "similarity": "cosine" },
+    "dataset": "movielens_1m"
+    },
+  "ALS": {
+    "params": {
+      "n_factors": 32,
+      "n_iterations": 35,
+      "regularization": 0.14252739508200005
+    },
+    "dataset": "movielens_1m"
+  },
+  "BPR": {
+    "params": {
+      "n_factors": 128,
+      "n_iterations": 400,
+      "learning_rate": 5.18e-05,
+      "regularization": 0.09
+    },
+    "dataset": "movielens_1m"
+  },
+  "DeepMF": {
+    "params": {
+      "n_factors": 64,
+      "hidden_units": "128,64,32",
+      "n_iterations": 80,
+      "learning_rate": 0.001,
+      "dropout": 0.2,
+      "regularization": 0.01
+    },
+    "dataset": "movielens_1m"
+  }
+}

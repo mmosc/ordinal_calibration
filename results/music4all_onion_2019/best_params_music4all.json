@@ -1,0 +1,32 @@
+{
+  "ALS": {
+    "params": {
+      "n_factors": 256,
+      "n_iterations": 100,
+      "regularization": 0.035,
+      "train_popularity_blend": 0.15
+  }},
+  "ItemKNN": {
+    "params": {
+      "k": 350,
+      "similarity": "cosine"
+    }
+  },
+  "BPR": {
+    "params": {
+      "n_factors": 128,
+      "n_iterations": 160,
+      "learning_rate": 1.9036802148316658e-05,
+      "regularization": 0.04634191691327389
+    }
+  },
+  "DeepMF": {
+    "params": {
+      "n_factors": 32,
+      "hidden_units": "64,32,16",
+      "n_iterations": 80,
+      "learning_rate": 0.001353451135368811,
+      "regularization": 0.025023174731892018,
+      "dropout": 0.18289224933563805
+    }}
+}
