@@ -21,8 +21,8 @@ Set `PYTHONHASHSEED=42` for reproducible RecBole training.
 
 Datasets are **not** bundled. Place files in:
 
-- [`dataset_ml-1m/README.md`](dataset_ml-1m/README.md) — MovieLens 1M
-- [`dataset_music4all_onion/preprocessed_2019/README.md`](dataset_music4all_onion/preprocessed_2019/README.md) — Music4All 2019 slice
+- [`dataset_ml-1m/README.md`](dataset_ml-1m/README.md) — MovieLens 1M ([download](https://grouplens.org/datasets/movielens/1m/))
+- [`dataset_music4all_onion/preprocessed_2019/README.md`](dataset_music4all_onion/preprocessed_2019/README.md) — Music4All 2019 slice ([download](https://zenodo.org/records/20639115))
 
 ## Quick start
 

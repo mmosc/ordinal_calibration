@@ -1,0 +1,7 @@
+# MovieLens 1M (download from https://grouplens.org/datasets/movielens/1m/)
+dataset_ml-1m/ratings.dat
+dataset_ml-1m/movies.dat
+
+# Music4All 2019 interactions (download from https://zenodo.org/records/20639115)
+dataset_music4all_onion/preprocessed_2019/interactions_2019_min2playsPerUserTrack.parquet
+dataset_music4all_onion/preprocessed_2019/interactions_2019_min2playsPerUserTrack.csv
